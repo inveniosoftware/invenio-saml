@@ -1,5 +1,5 @@
 ..
-    SPDX-FileCopyrightText: 2021 CERN.
+    SPDX-FileCopyrightText: 2021-2026 CERN.
     SPDX-FileCopyrightText: 2019-2024 Esteban J. Garcia Gabancho.
     SPDX-FileCopyrightText: 2024-2026 Graz University of Technology.
     SPDX-FileCopyrightText: 2025 KTH Royal Institute of Technology.
@@ -8,6 +8,10 @@
 
 Changes
 =======
+
+Version v5.1.0 (released 2026-11-24)
+
+- chore(setup): bump dependencies
 
 Version v5.0.3 (released 2026-08-04)
 

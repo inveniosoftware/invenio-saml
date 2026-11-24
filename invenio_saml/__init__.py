@@ -3,6 +3,7 @@
 # SPDX-FileCopyrightText: 2025 KTH Royal Institute of Technology.
 # SPDX-FileCopyrightText: 2026 TU Wien.
 # SPDX-License-Identifier: MIT
+# SPDX-FileCopyrightText: 2021-2026 CERN.
 
 """Invenio module that provides SAML integration.
 
@@ -55,6 +56,6 @@ This is how you can use them:
 
 from .ext import InvenioSSOSAML
 
-__version__ = "5.0.3"
+__version__ = "5.1.0"
 
 __all__ = ("__version__", "InvenioSSOSAML")
